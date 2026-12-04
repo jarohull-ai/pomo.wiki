@@ -2,11 +2,20 @@
 
 Welcome! This wiki contains detailed documentation for the Pomodoro Timer application.
 
+## 🎬 Screenshots & UI Preview
+
+| State | View |
+|-------|------|
+| **Ready to Start** | ![Ready](https://raw.githubusercontent.com/jarohull-ai/pomo/master/screenshots/mockup-ready.svg) |
+| **Working Session** | ![Working](https://raw.githubusercontent.com/jarohull-ai/pomo/master/screenshots/mockup-working.svg) |
+| **Break Time** | ![Break](https://raw.githubusercontent.com/jarohull-ai/pomo/master/screenshots/mockup-break.svg) |
+| **Settings** | ![Settings](https://raw.githubusercontent.com/jarohull-ai/pomo/master/screenshots/mockup-settings.svg) |
+
 ## 📚 Getting Started
 
 - **[Installation Guide](Installation.md)** - How to install on Arch, Ubuntu, Fedora, or build from source
+- **[Screenshots](Screenshots.md)** - Detailed UI preview with mockups and customization guide
 - **[Troubleshooting](Troubleshooting.md)** - Common issues and solutions
-- **[Screenshots](Screenshots.md)** - UI preview and visual guide
 
 ## 🏗️ For Developers
 
